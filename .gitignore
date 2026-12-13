@@ -1,0 +1,6 @@
+.DS_Store
+~$*
+katalon/QA_CRM_A3/Reports/
+katalon/QA_CRM_A3/bin/
+katalon/QA_CRM_A3/Libs/S*.groovy
+katalon/QA_CRM_A3/Libs/TempTestCase*
