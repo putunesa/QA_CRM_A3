@@ -4,3 +4,14 @@ katalon/QA_CRM_A3/Reports/
 katalon/QA_CRM_A3/bin/
 katalon/QA_CRM_A3/Libs/S*.groovy
 katalon/QA_CRM_A3/Libs/TempTestCase*
+
+.settings/
+Checkpoints/
+Data Files/
+Libs/
+Screenshots/
+Test Suites/
+.classpath
+.project
+README.md
+README_CARA_PAKAI.txt
